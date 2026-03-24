@@ -20,7 +20,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Home", path: "/" },
-    { name: "Medical Equipment", path: "/equipment" },
+    { name: "Equipment", path: "/equipment" },
     { name: "Clinical Services", path: "/services" },
     { name: "About Us", path: "/about" },
     { name: "Contact", path: "/contact" },
